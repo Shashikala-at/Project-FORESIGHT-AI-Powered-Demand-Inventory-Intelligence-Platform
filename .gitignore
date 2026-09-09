@@ -1,0 +1,17 @@
+# Large datasets
+data/kaggle/
+data/processed/*.csv
+
+# Trained models
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
